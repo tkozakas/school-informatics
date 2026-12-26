@@ -1,0 +1,11 @@
+*.exe
+*.o
+*.out
+*.depend
+*.layout
+.idea/
+.vscode/
+bin/
+obj/
+cmake-build-*/
+.DS_Store
